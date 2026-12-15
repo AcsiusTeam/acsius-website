@@ -31,36 +31,42 @@ export function SeoContent() {
               Why businesses choose ACSIUS
             </p>
             <h2 className="mt-5 font-display text-4xl font-extrabold leading-[1.08] text-foreground lg:text-[3.2rem]">
-              Website designing and development company in India, built around outcomes.
+              Website Designing and Development Company in India Focused on Business Growth
             </h2>
 
             <div className="mt-7 max-w-[68ch] space-y-5 text-base leading-relaxed text-muted-foreground">
               <p>
-                ACSIUS Technologies is a New Delhi–based website designing company in India,
-                providing web design services and website development services in India for
-                organisations that need more than a brochure site. Since 2010 our designers and engineers have delivered over 500
-                projects — from responsive website design for growing startups to custom web
-                development and enterprise platforms for teams across healthcare, education,
-                finance, manufacturing and retail.
+                ACSIUS is a New Delhi–based website designing and development company in India, 
+                helping businesses create professional websites, scalable digital platforms and 
+                custom software solutions. Established in 2010, we work with startups, growing 
+                businesses and established organisations across India and international markets.
               </p>
               <p>
-                Every engagement starts with the commercial question: what should this website
-                actually achieve? From there we shape UI UX design around real user journeys, then
-                build on the platform that fits — WordPress development for content-led marketing
-                sites, Shopify and Magento for ecommerce website development, and Laravel, React or
-                Node.js for web application development and custom software development.
+                Our website design and development services cover everything from responsive business websites
+                and WordPress development to advanced eCommerce platforms and custom web applications. 
+                We focus on creating websites that are easy to navigate, visually engaging, technically sound and
+                designed around real business objectives.
               </p>
               <p>
-                Performance and visibility are not an afterthought. We deliver SEO-friendly website
-                development with semantic markup, structured data, sensible information
-                architecture and Core Web Vitals budgets enforced before launch, so your pages are
-                fast for people and legible to search engines. After go-live, care plans, analytics
-                and CRO keep the site improving instead of quietly ageing.
+                Our development team works with technologies and platforms including WordPress, Shopify,
+                Magento, PHP, Laravel, React and Node.js. Whether you need a new business website, an eCommerce
+                store, a customer portal or a custom software platform, we help identify the right technology for your
+                requirements.
               </p>
               <p>
-                Whether you are replacing a slow legacy site, launching a new product, or planning a
-                full digital transformation programme, you get a named delivery lead, transparent
-                sprints and engineers who will explain every technical decision in plain language.
+                Beyond development, ACSIUS provides digital marketing services, including <a href="https://www.acsius.com/seo-services-india">SEO</a>, AI SEO, PPC
+                management, social media optimisation and content marketing. These services help businesses
+                strengthen their online visibility, attract relevant audiences and generate enquiries through digital channels.
+              </p>
+              <p>
+                We also understand that launching a website is only the beginning. Our approach includes
+                performance optimisation, technical SEO considerations, website maintenance and ongoing support to 
+                help businesses maintain and improve their digital platforms.
+              </p>
+              <p>
+                With 16+ years of industry experience and projects delivered for clients across multiple countries,
+                ACSIUS combines creative thinking, technical expertise and practical business
+                understanding to deliver digital solutions that support long-term growth.
               </p>
             </div>
           </Reveal>
