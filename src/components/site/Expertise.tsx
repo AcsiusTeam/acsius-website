@@ -47,8 +47,9 @@ export function Expertise() {
           </Reveal>
           <Reveal delay={120}>
             <p className="max-w-sm text-base leading-relaxed text-muted-foreground">
-              Hover or tap any capability to see the stack, the business benefit and the industries
-              we deliver it for.
+              From website design and development to custom software, mobile applications, eCommerce and digital marketing, 
+              ACSIUS provides integrated technology solutions that help businesses build, manage and grow their digital presence. 
+              Our specialists combine design, engineering and digital expertise to deliver solutions aligned with your business goals.
             </p>
           </Reveal>
         </div>
