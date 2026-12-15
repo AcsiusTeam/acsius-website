@@ -26,12 +26,12 @@ export function Testimonials() {
               Client Stories
             </p>
             <h2 className="mt-5 max-w-3xl font-display text-4xl font-extrabold leading-[1.08] lg:text-[3.4rem]">
-              Hear it from the people who signed off the invoice.
+              What Our Clients Say About Working With ACSIUS
             </h2>
           </Reveal>
           <Reveal delay={100}>
             <p className="max-w-xs text-sm leading-relaxed text-navy-foreground/70">
-              Real founders and directors on what changed after launch — filmed at their offices.
+              Hear directly from our clients about their experience working with our team, the solutions we've delivered and the difference our work has made to their businesses.
             </p>
           </Reveal>
         </div>
