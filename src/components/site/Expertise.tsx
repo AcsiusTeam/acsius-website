@@ -42,7 +42,7 @@ export function Expertise() {
               Our Expertise
             </p>
             <h2 className="mt-5 max-w-3xl font-display text-4xl font-extrabold leading-[1.08] text-foreground lg:text-[3.4rem]">
-              Ten core capabilities. One accountable delivery team.
+              Everything Your Business Needs to Grow Digitally
             </h2>
           </Reveal>
           <Reveal delay={120}>
