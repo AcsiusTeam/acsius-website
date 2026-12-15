@@ -3,19 +3,19 @@ import { AWARDS } from "@/lib/site";
 const FAQS = [
   {
     q: "What web design services in India does ACSIUS offer?",
-    a: "Website design, UI/UX design, responsive website development, WordPress, Shopify and Magento ecommerce development, Laravel and React web applications, plus technical SEO — delivered from New Delhi to clients in 35+ countries.",
+    a: "ACSIUS offers professional website design and development services, including UI/UX design, responsive website development, WordPress development, Shopify and Magento eCommerce solutions, and custom web applications. We also provide technical SEO to help businesses build user-friendly, search-engine-ready websites.",
   },
   {
     q: "How much does website development in India cost?",
-    a: "Marketing websites are quoted as a fixed scope package; ecommerce stores and custom web applications are priced after a discovery call. Every proposal lists scope, milestones and timelines in writing before work starts.",
+    a: "Website development costs depend on the project's requirements, design complexity, functionality and technology. At ACSIUS, marketing websites are generally offered as fixed-scope packages, while eCommerce platforms and custom web applications are priced according to their specific requirements. We provide a detailed proposal covering project scope, deliverables, milestones and costs before development begins.",
   },
   {
     q: "How long does it take to design and develop a website?",
-    a: "A marketing website usually takes 4–8 weeks from discovery to launch. Ecommerce and custom web application projects typically run 8–16 weeks depending on integrations and content volume.",
+    a: "The development timeline depends on the size and complexity of the project. A standard marketing website typically takes 4–8 weeks, while eCommerce websites and custom web applications may take 8–16 weeks or longer depending on integrations, functionality and content requirements. A project-specific timeline is shared during the initial planning stage.",
   },
   {
     q: "Why choose ACSIUS as your website development company in India?",
-    a: "Since 2010 we have delivered 3000+ projects with a named delivery lead, sprint demos, Core Web Vitals budgets enforced before launch, SEO-ready markup and structured data, and post-launch care plans.",
+    a: "ACSIUS Technologies combines over 16 years of industry experience with expertise in website design, web development, eCommerce, custom software and digital solutions. Since 2010, we have delivered 3,000+ projects, working with businesses across multiple industries and international markets. Our approach focuses on clear communication, reliable development, performance optimisation and ongoing technical support.",
   },
 ];
 import { Reveal } from "@/components/motion";
