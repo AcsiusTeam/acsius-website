@@ -20,7 +20,9 @@ export function WhyAcsius() {
           </Reveal>
           <Reveal delay={100}>
             <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
-              Eight areas where clients tell us we work differently from the agency they left.
+              Choosing the right technology partner is essential for long-term business growth. 
+              At ACSIUS , we combine experienced professionals, transparent project management, 
+              reliable development practices and ongoing support to help businesses turn their ideas into successful digital solutions.
             </p>
           </Reveal>
         </div>
