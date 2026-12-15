@@ -126,7 +126,7 @@ export function Hero() {
             <Reveal>
               <p className="eyebrow text-navy-foreground/75">
                 <span className="h-px w-8 bg-ember" />
-                Web Design Services in India · Since 2010
+                Best Web Design Services in India · Since 2010
               </p>
             </Reveal>
 
