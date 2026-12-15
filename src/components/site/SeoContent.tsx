@@ -17,6 +17,30 @@ const FAQS = [
     q: "Why choose ACSIUS as your website development company in India?",
     a: "ACSIUS Technologies combines over 16 years of industry experience with expertise in website design, web development, eCommerce, custom software and digital solutions. Since 2010, we have delivered 3,000+ projects, working with businesses across multiple industries and international markets. Our approach focuses on clear communication, reliable development, performance optimisation and ongoing technical support.",
   },
+    {
+    q: "Does ACSIUS provide custom software development services?",
+    a: "Yes. ACSIUS provides custom software development services to help businesses streamline operations and improve productivity. Our solutions include CRM, ERP, HRM, payroll systems, school management software, hospital management software and other business-specific applications developed around individual requirements.",
+  },
+  {
+    q: "Does ACSIUS develop mobile applications?",
+    a: "Yes. ACSIUS provides mobile application development services for businesses looking to build functional and user-friendly mobile experiences. We develop customised mobile applications based on project requirements, business objectives, platform preferences and integration needs.",
+  },
+  {
+    q: "Can ACSIUS develop custom eCommerce websites?",
+    a: "Yes. ACSIUS develops eCommerce websites using platforms such as Shopify, WooCommerce and Magento. Our services include customised storefront design, product catalogue management, shopping cart functionality, payment gateway integration and responsive shopping experiences designed to support online business growth.",
+  },
+  {
+    q: "Does ACSIUS provide SEO and digital marketing services?",
+    a: "Yes. ACSIUS offers digital marketing services, including search engine optimisation (SEO), AI SEO, local SEO, PPC advertising, social media optimisation, content marketing and online reputation management. Our strategies help businesses improve online visibility, reach relevant audiences and generate potential customer enquiries.",
+  },
+    {
+    q: "Does ACSIUS work with international clients?",
+    a: "Yes. ACSIUS Technologies works with businesses in India and international markets. Our team has experience delivering digital projects for clients across 35+ countries. We use remote communication and project management processes to collaborate with clients throughout different stages of their projects.",
+  },
+  {
+    q: "Does ACSIUS provide website maintenance and support?",
+    a: "Yes. ACSIUS provides website maintenance and technical support to help businesses keep their websites secure, updated and performing efficiently. Depending on the service requirements, support can include software updates, bug fixes, security checks, performance optimisation, troubleshooting and ongoing website improvements.",
+  },
 ];
 import { Reveal } from "@/components/motion";
 
