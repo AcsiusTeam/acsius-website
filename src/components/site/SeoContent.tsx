@@ -15,7 +15,7 @@ const FAQS = [
   },
   {
     q: "Why choose ACSIUS as your website development company in India?",
-    a: "ACSIUS Technologies combines over 16 years of industry experience with expertise in website design, web development, eCommerce, custom software and digital solutions. Since 2010, we have delivered 3,000+ projects, working with businesses across multiple industries and international markets. Our approach focuses on clear communication, reliable development, performance optimisation and ongoing technical support.",
+    a: "ACSIUS combines over 16 years of industry experience with expertise in website design, web development, eCommerce, custom software and digital solutions. Since 2010, we have delivered 3,000+ projects, working with businesses across multiple industries and international markets. Our approach focuses on clear communication, reliable development, performance optimisation and ongoing technical support.",
   },
     {
     q: "Does ACSIUS provide custom software development services?",
@@ -35,7 +35,7 @@ const FAQS = [
   },
     {
     q: "Does ACSIUS work with international clients?",
-    a: "Yes. ACSIUS Technologies works with businesses in India and international markets. Our team has experience delivering digital projects for clients across 35+ countries. We use remote communication and project management processes to collaborate with clients throughout different stages of their projects.",
+    a: "Yes. ACSIUS works with businesses in India and international markets. Our team has experience delivering digital projects for clients across 35+ countries. We use remote communication and project management processes to collaborate with clients throughout different stages of their projects.",
   },
   {
     q: "Does ACSIUS provide website maintenance and support?",
@@ -78,7 +78,7 @@ export function SeoContent() {
                 requirements.
               </p>
               <p>
-                Beyond development, ACSIUS provides digital marketing services, including <a href="https://www.acsius.com/seo-services-india">SEO</a>, AI SEO, PPC
+                Beyond development, ACSIUS provides digital marketing services, including SEO, AI SEO, PPC
                 management, social media optimisation and content marketing. These services help businesses
                 strengthen their online visibility, attract relevant audiences and generate enquiries through digital channels.
               </p>
