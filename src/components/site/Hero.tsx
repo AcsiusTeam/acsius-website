@@ -142,7 +142,7 @@ export function Hero() {
 
             <Reveal delay={160}>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-navy-foreground/75">
-                ACSIUS Technologies is a website designing and development company in India, 
+                ACSIUS is a website designing and development company in India, 
                 helping businesses build powerful digital experiences through professional web design, custom website development, 
                 eCommerce solutions and web applications. Since 2010, we have delivered 3,000+ projects for clients across 35+ countries, 
                 combining creative design, reliable engineering and business-focused digital solutions.
